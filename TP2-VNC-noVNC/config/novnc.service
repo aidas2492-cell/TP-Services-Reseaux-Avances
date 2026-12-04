@@ -1,0 +1,11 @@
+[Unit]
+Description=noVNC (websockify) vers le serveur VNC :1
+After=network.target tigervncserver@:1.service
+
+[Service]
+User=aichatousy
+ExecStart=/opt/noVNC/utils/novnc_proxy --vnc localhost:5901 --listen 6080
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
