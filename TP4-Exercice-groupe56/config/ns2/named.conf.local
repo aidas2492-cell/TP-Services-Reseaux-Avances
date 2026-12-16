@@ -1,0 +1,13 @@
+zone "groupe56.lab" {
+   type slave;
+   masters { 192.168.56.10; };
+   file "/var/cache/bind/db.groupe56.lab";
+};
+
+zone "56.168.192.in-addr.arpa" {
+   type slave;
+   masters { 192.168.56.10; };
+   file "/var/cache/bind/db.inv";
+};
+include "/etc/bind/transfert.key";
+server 192.168.56.10 { keys { transfert-key; }; };

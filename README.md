@@ -11,6 +11,7 @@
 | 2 | VNC et noVNC | [PDF](TP2-VNC-noVNC/Rapport_TP_VNC_noVNC_SY.pdf) | TigerVNC + XFCE, tunnel SSH, noVNC/websockify, services systemd |
 | 3 | Serveur DHCP Kea | [PDF](TP3-DHCP-Kea/Rapport_TP_DHCP_Kea_SY.pdf) | réservation MAC, cycle DORA, baux dans MariaDB, API REST |
 | 4 | Service DNS avec BIND9 | [PDF](TP4-DNS-BIND9/Rapport_TP_DNS_BIND9_SY.pdf) | cache et ACL, zone directe et inverse, tests depuis Windows |
+| 4 bis | Exercice DNS complet groupe56.lab | [PDF](TP4-Exercice-groupe56/Rapport_TP4_Exercice_DNS_groupe56_SY.pdf) | primaire/secondaire, zone inverse, Kea, TSIG, ufw, journaux |
 
 ## Organisation
 
@@ -21,7 +22,8 @@ TP-Services-Reseaux-Avances/
 ├── TP1-SSH/         ← rapport
 ├── TP2-VNC-noVNC/   ← rapport, captures/, config/
 ├── TP3-DHCP-Kea/    ← rapport, captures/, config/
-└── TP4-DNS-BIND9/   ← rapport, captures/, config/ (zones DNS)
+├── TP4-DNS-BIND9/   ← rapport, captures/, config/ (zones DNS)
+└── TP4-Exercice-groupe56/ ← rapport, captures/, config/ns1, ns2, client1
 ```
 
 ## Environnement

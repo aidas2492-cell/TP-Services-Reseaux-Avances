@@ -1,0 +1,22 @@
+$TTL 3600
+@   IN  SOA ns1.groupe56.lab. admin.groupe56.lab. (
+        2026121603 ; Serial (date + numéro)
+        3600       ; Refresh
+        900        ; Retry
+        604800     ; Expire
+        300 )      ; Negative cache TTL
+
+@        IN  NS    ns1.groupe56.lab.
+@        IN  NS    ns2.groupe56.lab.
+
+ns1      IN  A     192.168.56.10
+ns2      IN  A     192.168.56.11
+dhcp     IN  A     192.168.56.5
+srv-web  IN  A     192.168.56.20
+client1  IN  A     192.168.56.50
+
+ssh      IN  CNAME srv-web
+novnc    IN  CNAME srv-web
+
+@        IN  MX 10 srv-web.groupe56.lab.
+@        IN  TXT   "TP4 DNS - Sokhna Aichatou SY - L3 GLSI"

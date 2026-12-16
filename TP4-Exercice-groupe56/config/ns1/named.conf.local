@@ -1,0 +1,21 @@
+include "/etc/bind/transfert.key";
+zone "glsi.local" {
+   type master;
+   file "/etc/bind/zones/db.glsi";
+};
+
+zone "groupe56.lab" {
+   type master;
+   file "/etc/bind/zones/db.groupe56.lab";
+   allow-transfer { key transfert-key; };
+   also-notify { 192.168.56.11; };
+   notify yes;
+};
+
+zone "56.168.192.in-addr.arpa" {
+   type master;
+   file "/etc/bind/zones/db.inv";
+   allow-transfer { key transfert-key; };
+   also-notify { 192.168.56.11; };
+   notify yes;
+};
